@@ -1,0 +1,38 @@
+<page-meta page-style="{{noScroll ? 'overflow: hidden;' : ''}}"></page-meta>
+
+<view class="container">
+  <!-- 合作方品牌区 -->
+  <view class="brand">
+    <image src="img/85674934089ffdab29ae14ff39165cff.jpg" class="logo" mode="aspectFit"></image>
+    <text class="brand-name">鹊堂羽坊</text>
+    <text class="slogan">AI舌诊 · 体质茶饮</text>
+  </view>
+
+  <!-- 弹性占位，将后续内容推到底部 -->
+  <view class="flex-grow"></view>
+
+  <!-- 核心入口：舌诊按钮 -->
+  <view class="main-entry">
+    <text class="tip">请在光线充足处拍摄，自然伸出舌头</text>
+    <button class="tongue-btn" bindtap="goToCamera">
+      <image src="img/camera.v1.png" class="btn-icon"></image>
+      <text>上传舌象，测体质</text>
+    </button>
+    
+  </view>
+
+  <!-- 项目理念 -->
+  <view class="concept">
+    <text class="title">传承中医 · 智养未来</text>
+    <text class="desc">基于AI舌诊与鹊堂羽坊茶方，为您定制专属养生方案</text>
+  </view>
+</view>
+
+<!-- 茶灵耶组件 -->
+<chalingye 
+  id="chalingye"
+  bind:menuAction="onChalingyeMenu"
+  bind:showMenu="onShowMenu"
+  bind:closeMenu="onCloseMenu"
+  position="bottom-left"
+/>

@@ -1,0 +1,17 @@
+<!-- pages/result/result.wxml -->
+<view class="container">
+  <view class="result-card">
+    <view class="title">分析结果</view>
+    <view class="body-type">体质：湿热质</view>
+    <view class="desc">易长痘、口干口苦、容易疲劳</view>
+  </view>
+  
+  <view class="tea-card">
+    <view class="tea-title">推荐茶饮</view>
+    <view class="tea-name">薏米祛湿茶</view>
+    <view class="tea-desc">由鹊堂羽坊出品，适合湿热体质</view>
+    <button class="buy-btn" open-type="contact">咨询客服</button>
+  </view>
+  <chalingye position="bottom-left" />
+  <button class="again-btn" bindtap="goToCamera">重新拍照</button>
+</view>

@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "茶灵耶",
+  "usingComponents": {
+    "chalingye": "/components/chalingye/chalingye"
+  }
+}

@@ -1,0 +1,70 @@
+/* pages/result/result.wxss */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40rpx;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f8f4e8 0%, #ffffff 100%);
+}
+
+.result-card, .tea-card {
+  width: 100%;
+  background: white;
+  border-radius: 40rpx;
+  padding: 40rpx;
+  margin-bottom: 40rpx;
+  box-shadow: 0 10rpx 30rpx rgba(0, 0, 0, 0.05);
+}
+
+.result-card .title, .tea-card .tea-title {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #3e2c1b;
+  margin-bottom: 30rpx;
+  display: block;
+  border-left: 8rpx solid #a1c487;
+  padding-left: 20rpx;
+}
+
+.body-type {
+  font-size: 40rpx;
+  font-weight: 600;
+  color: #6d8f6d;
+  margin-bottom: 20rpx;
+}
+
+.desc, .tea-desc {
+  font-size: 28rpx;
+  color: #7e6b58;
+  line-height: 1.6;
+}
+
+.tea-name {
+  font-size: 48rpx;
+  font-weight: 600;
+  color: #3e2c1b;
+  margin: 20rpx 0 10rpx;
+}
+
+.buy-btn {
+  margin-top: 30rpx;
+  background: #a1c487;
+  color: white;
+  border-radius: 60rpx;
+  font-size: 32rpx;
+  height: 80rpx;
+  line-height: 80rpx;
+}
+
+.again-btn {
+  margin-top: 20rpx;
+  background: transparent;
+  color: #8b7355;
+  border: 2rpx solid #c7b5a2;
+  border-radius: 60rpx;
+  font-size: 32rpx;
+  height: 80rpx;
+  line-height: 80rpx;
+  width: 60%;
+}

@@ -1,0 +1,19 @@
+<!-- pages/camera/camera.wxml -->
+<view class="container">
+  <view class="header">上传舌象照片</view>
+  <view class="tip">请在光线充足处拍摄，自然伸出舌头</view>
+
+  <view class="image-preview" bindtap="chooseImage">
+    <image wx:if="{{imageUrl}}" src="{{imageUrl}}" mode="aspectFill"></image>
+    <view wx:else class="placeholder">
+      <text>点击拍照或上传</text>
+    </view>
+  </view>
+  <chalingye position="bottom-left" />
+  <button
+    type="primary"
+    class="analyze-btn"
+    disabled="{{!imageUrl}}"
+    bindtap="analyzeTongue"
+  >开始分析</button>
+</view>

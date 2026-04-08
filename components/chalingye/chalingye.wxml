@@ -1,0 +1,31 @@
+<view 
+  class="chalingye-wrapper" 
+  style="left: {{posX}}px; top: {{posY}}px;"
+  bindtouchstart="onTouchStart"
+  bindtouchmove="onTouchMove"
+  bindtouchend="onTouchEnd"
+  catchtap="onSingleTap"
+>
+  <image 
+    class="chalingye-img {{animationClass}}" 
+    src="{{currentImg}}" 
+    mode="aspectFit"
+  ></image>
+  <view class="bubble" wx:if="{{bubbleText}}">
+    <text>{{bubbleText}}</text>
+  </view>
+
+  <!-- 气泡菜单（双击时出现） -->
+  <block wx:if="{{showMenu}}">
+    <view 
+      wx:for="{{menuItems}}" 
+      wx:key="index"
+      class="menu-bubble menu-bubble-{{index}}"
+      style="left: {{item.x}}px; top: {{item.y}}px; animation-delay: {{item.delay}}s;"
+      bindtap="onMenuItemTap"
+      data-action="{{item.action}}"
+    >
+      <text>{{item.name}}</text>
+    </view>
+  </block>
+</view>
